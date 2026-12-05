@@ -6,7 +6,7 @@ Pantheon core: A Proxmox host on a dell r210 rackmount server, running PFsense f
 
 Volta Node: 1x Nvidia Tesla V100 32gb, 64gb of ram, running qwen3.8 flash next at 70t/s writing and 1000t/s reading.
 
-Pascal Node: 2x Nvidia Tesla P100 16gb, 64gb of ram, running 2 more copies of qwen3.8 flash next, 2 slots of 25t/s and 400t/s reading. 1660 super for voice transcription and qwen3 0.5B fine tuned.
+Pascal Node: 2x Nvidia Tesla P100 16gb, 64gb of ram, running 2 more copies of qwen4 35b a3b, 2 slots of 80t/s and 800t/s reading. 1660 super for voice transcription and qwen3 0.5B fine tuned for auto prompting.
 
 Maximus Node: 1x Nvidia GeForce RTX 5070 12gb, 64gb of ram, running qwen3.8 flash next at 70t/s and 1800t/s reading
 
